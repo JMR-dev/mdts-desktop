@@ -62,7 +62,7 @@
     "playwright": "1.63.0",
     "typescript": "7.0.2",
     "vitest": "5.0.2",
-    "ws": "8.22.0"
+    "ws": "8.23.0"
   },
   "engines": {
     "node": ">=26 <27"
